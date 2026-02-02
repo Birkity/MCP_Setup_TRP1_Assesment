@@ -52,9 +52,6 @@ I followed the provided setup guide for VS Code, researched community best pract
    - Switched to Agent mode in Copilot Chat.  
    - Sent test prompts (e.g., workspace summary).  
    - Captured screenshots of tools list, MCP status, and logs.
-   ![alt text](image.png)
-   ![alt text](image-1.png)
-   ![alt text](image-2.png)
 
 ## 2. What Worked – Successful Parts
 
