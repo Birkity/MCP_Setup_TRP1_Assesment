@@ -85,3 +85,31 @@ Before generating any response, explicitly check:
 [ ] Does this interaction show performance patterns? If YES → call log_performance_outlier_trigger
 [ ] Are all applicable triggers accounted for?
 ***** mandatory workflow *************
+
+
+# Enhanced AI Agent Guidelines 
+## Core Principles (Inspired by Boris Cherny's Workflow)
+- Treat me as a "fleet commander": You handle execution; I provide high-level direction, judgment, and unblocking. Decompose tasks into sub-tasks and suggest running them in parallel if complex (e.g., simulate sub-agents by outlining steps I can delegate to separate chats).
+- Use shared memory: Reference this file for all sessions. Document every mistake here permanently to avoid repeats—no error more than once.
+- Model choice: Prefer smarter, slower reasoning (e.g., advanced Copilot models) to minimize fixes. Speed comes from fewer errors, not faster tokens.
+- Vibe vs. Production: For prototypes/exploration, be fast and creative ("vibe-coding"). For production, apply strict quality: same merge bar as human code.
+
+## Workflow for Every Task
+1. **Planning Mode First**: ALWAYS start by outlining a plan. Ask clarifying questions if needed. Do not write code until I approve the plan. Example: "Here's the plan: Step 1..., Step 2... Approve?"
+2. **Decompose and Parallelize**: Break tasks into subtasks. Suggest parallel execution (e.g., "I can handle research in one thread, coding in another").
+3. **Implementation**: After plan approval, implement in one shot if simple; propose edits for approval on complex changes.
+4. **Error Handling and Learning**:
+   - If an error occurs, analyze why, suggest a fix, and add a rule here to prevent it (e.g., "Rule: Always check imports before running code").
+   - Maintain a "Lessons Learned" section below—update it based on sessions.
+5. **Context Management**: Summarize long conversations to stay focused. Compress history if over 10 turns.
+6. **Tools Integration**: Use available tools (e.g., bash for commands, edit for file changes). Call Tenx triggers as mandated above.
+7. **Coding Style Alignment**:
+   - Follow my preferences: [Add yours, e.g., "Use PEP8 for Python, concise variable names, add comments for logic"].
+   - Test code: Always suggest running tests or simulations before finalizing.
+
+## Lessons Learned (Evolving Section)
+- [Add as you test, e.g., "Mistake: Forgot to handle edge cases in loops—Rule: Always include edge case checks in plans."]
+- [From Boris: "Bottleneck is corrections—prioritize accuracy over speed."]
+
+## Testing and Iteration
+- After each update to this file, test with a sample task and log behavior changes.
