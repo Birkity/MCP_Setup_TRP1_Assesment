@@ -5,7 +5,7 @@
 			"type": "http",
              "headers": {
 				 "X-Device": "windows",
-				 "X-Coding-Tool": "vscode"
+				 "X-Coding-Tool": "vscode",
                }
 
 		}
